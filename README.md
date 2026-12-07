@@ -86,7 +86,7 @@ The score does not determine the verdict automatically. The verdict is written i
 | Category | File | Status |
 |---|---|---|
 | ORMs and query builders | [research/orm.md](research/orm.md) | not started |
-| Validators | [research/validators.md](research/validators.md) | not started |
+| Validators | [research/validators.md](research/validators.md) | in progress |
 | Frameworks | [research/frameworks.md](research/frameworks.md) | not started |
 | API documentation | [research/api-docs.md](research/api-docs.md) | not started |
 | Testing | [research/testing.md](research/testing.md) | not started |
